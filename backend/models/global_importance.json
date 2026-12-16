@@ -1,0 +1,354 @@
+{
+  "best_model": "random_forest",
+  "best_model_name": "Random Forest Classifier",
+  "permutation_sample_size": 2000,
+  "shap_sample_size": 350,
+  "scoring": "roc_auc",
+  "by_model": {
+    "logistic_regression": [
+      {
+        "feature": "marital_status",
+        "label": "Marital Status",
+        "permutation_importance": 0.09654,
+        "permutation_std": 0.00338,
+        "mean_abs_shap": 1.14001
+      },
+      {
+        "feature": "capital_gain",
+        "label": "Capital Gain",
+        "permutation_importance": 0.03312,
+        "permutation_std": 0.00139,
+        "mean_abs_shap": 0.82295
+      },
+      {
+        "feature": "education",
+        "label": "Education",
+        "permutation_importance": 0.03503,
+        "permutation_std": 0.00202,
+        "mean_abs_shap": 0.52601
+      },
+      {
+        "feature": "occupation",
+        "label": "Occupation",
+        "permutation_importance": 0.01744,
+        "permutation_std": 0.00141,
+        "mean_abs_shap": 0.44481
+      },
+      {
+        "feature": "relationship",
+        "label": "Relationship",
+        "permutation_importance": 0.01185,
+        "permutation_std": 0.00253,
+        "mean_abs_shap": 0.36085
+      },
+      {
+        "feature": "sex",
+        "label": "Sex",
+        "permutation_importance": 0.00606,
+        "permutation_std": 0.00301,
+        "mean_abs_shap": 0.3315
+      },
+      {
+        "feature": "age",
+        "label": "Age",
+        "permutation_importance": 0.00756,
+        "permutation_std": 0.00216,
+        "mean_abs_shap": 0.27158
+      },
+      {
+        "feature": "hours_per_week",
+        "label": "Hours / Week",
+        "permutation_importance": 0.01219,
+        "permutation_std": 0.00193,
+        "mean_abs_shap": 0.25821
+      },
+      {
+        "feature": "capital_loss",
+        "label": "Capital Loss",
+        "permutation_importance": 0.00602,
+        "permutation_std": 0.00101,
+        "mean_abs_shap": 0.15529
+      },
+      {
+        "feature": "workclass",
+        "label": "Workclass",
+        "permutation_importance": 0.00204,
+        "permutation_std": 0.00074,
+        "mean_abs_shap": 0.10401
+      },
+      {
+        "feature": "race",
+        "label": "Race",
+        "permutation_importance": 0.00014,
+        "permutation_std": 0.00061,
+        "mean_abs_shap": 0.05929
+      },
+      {
+        "feature": "native_country",
+        "label": "Native Country",
+        "permutation_importance": 0.00074,
+        "permutation_std": 0.00116,
+        "mean_abs_shap": 0.05687
+      }
+    ],
+    "decision_tree": [
+      {
+        "feature": "marital_status",
+        "label": "Marital Status",
+        "permutation_importance": 0.11541,
+        "permutation_std": 0.00653,
+        "mean_abs_shap": 0.15416
+      },
+      {
+        "feature": "occupation",
+        "label": "Occupation",
+        "permutation_importance": 0.02612,
+        "permutation_std": 0.00211,
+        "mean_abs_shap": 0.05886
+      },
+      {
+        "feature": "capital_gain",
+        "label": "Capital Gain",
+        "permutation_importance": 0.04446,
+        "permutation_std": 0.00115,
+        "mean_abs_shap": 0.0524
+      },
+      {
+        "feature": "age",
+        "label": "Age",
+        "permutation_importance": 0.04833,
+        "permutation_std": 0.00689,
+        "mean_abs_shap": 0.04699
+      },
+      {
+        "feature": "education",
+        "label": "Education",
+        "permutation_importance": 0.01925,
+        "permutation_std": 0.00496,
+        "mean_abs_shap": 0.03543
+      },
+      {
+        "feature": "hours_per_week",
+        "label": "Hours / Week",
+        "permutation_importance": 0.0185,
+        "permutation_std": 0.00555,
+        "mean_abs_shap": 0.0335
+      },
+      {
+        "feature": "capital_loss",
+        "label": "Capital Loss",
+        "permutation_importance": 0.01438,
+        "permutation_std": 0.00205,
+        "mean_abs_shap": 0.01917
+      },
+      {
+        "feature": "sex",
+        "label": "Sex",
+        "permutation_importance": 0.00226,
+        "permutation_std": 0.00176,
+        "mean_abs_shap": 0.00553
+      },
+      {
+        "feature": "workclass",
+        "label": "Workclass",
+        "permutation_importance": 0.00018,
+        "permutation_std": 0.00112,
+        "mean_abs_shap": 0.00464
+      },
+      {
+        "feature": "relationship",
+        "label": "Relationship",
+        "permutation_importance": 0.0008,
+        "permutation_std": 0.00138,
+        "mean_abs_shap": 0.00344
+      },
+      {
+        "feature": "native_country",
+        "label": "Native Country",
+        "permutation_importance": 0.00076,
+        "permutation_std": 0.00037,
+        "mean_abs_shap": 0.00176
+      },
+      {
+        "feature": "race",
+        "label": "Race",
+        "permutation_importance": -0.00097,
+        "permutation_std": 0.0005,
+        "mean_abs_shap": 0.00033
+      }
+    ],
+    "random_forest": [
+      {
+        "feature": "marital_status",
+        "label": "Marital Status",
+        "permutation_importance": 0.042,
+        "permutation_std": 0.00198,
+        "mean_abs_shap": 0.083
+      },
+      {
+        "feature": "relationship",
+        "label": "Relationship",
+        "permutation_importance": 0.01673,
+        "permutation_std": 0.00108,
+        "mean_abs_shap": 0.06024
+      },
+      {
+        "feature": "occupation",
+        "label": "Occupation",
+        "permutation_importance": 0.0188,
+        "permutation_std": 0.00095,
+        "mean_abs_shap": 0.04532
+      },
+      {
+        "feature": "education",
+        "label": "Education",
+        "permutation_importance": 0.01883,
+        "permutation_std": 0.00222,
+        "mean_abs_shap": 0.03764
+      },
+      {
+        "feature": "capital_gain",
+        "label": "Capital Gain",
+        "permutation_importance": 0.03445,
+        "permutation_std": 0.0019,
+        "mean_abs_shap": 0.03384
+      },
+      {
+        "feature": "age",
+        "label": "Age",
+        "permutation_importance": 0.01094,
+        "permutation_std": 0.00245,
+        "mean_abs_shap": 0.03156
+      },
+      {
+        "feature": "hours_per_week",
+        "label": "Hours / Week",
+        "permutation_importance": 0.00912,
+        "permutation_std": 0.00254,
+        "mean_abs_shap": 0.02902
+      },
+      {
+        "feature": "sex",
+        "label": "Sex",
+        "permutation_importance": 0.00131,
+        "permutation_std": 0.00104,
+        "mean_abs_shap": 0.01708
+      },
+      {
+        "feature": "capital_loss",
+        "label": "Capital Loss",
+        "permutation_importance": 0.00827,
+        "permutation_std": 0.00122,
+        "mean_abs_shap": 0.01044
+      },
+      {
+        "feature": "workclass",
+        "label": "Workclass",
+        "permutation_importance": 0.00166,
+        "permutation_std": 0.00074,
+        "mean_abs_shap": 0.00561
+      },
+      {
+        "feature": "race",
+        "label": "Race",
+        "permutation_importance": 0.00051,
+        "permutation_std": 0.00017,
+        "mean_abs_shap": 0.00226
+      },
+      {
+        "feature": "native_country",
+        "label": "Native Country",
+        "permutation_importance": 6e-05,
+        "permutation_std": 0.00033,
+        "mean_abs_shap": 0.00198
+      }
+    ]
+  },
+  "primary_importance": [
+    {
+      "feature": "marital_status",
+      "label": "Marital Status",
+      "permutation_importance": 0.042,
+      "permutation_std": 0.00198,
+      "mean_abs_shap": 0.083
+    },
+    {
+      "feature": "relationship",
+      "label": "Relationship",
+      "permutation_importance": 0.01673,
+      "permutation_std": 0.00108,
+      "mean_abs_shap": 0.06024
+    },
+    {
+      "feature": "occupation",
+      "label": "Occupation",
+      "permutation_importance": 0.0188,
+      "permutation_std": 0.00095,
+      "mean_abs_shap": 0.04532
+    },
+    {
+      "feature": "education",
+      "label": "Education",
+      "permutation_importance": 0.01883,
+      "permutation_std": 0.00222,
+      "mean_abs_shap": 0.03764
+    },
+    {
+      "feature": "capital_gain",
+      "label": "Capital Gain",
+      "permutation_importance": 0.03445,
+      "permutation_std": 0.0019,
+      "mean_abs_shap": 0.03384
+    },
+    {
+      "feature": "age",
+      "label": "Age",
+      "permutation_importance": 0.01094,
+      "permutation_std": 0.00245,
+      "mean_abs_shap": 0.03156
+    },
+    {
+      "feature": "hours_per_week",
+      "label": "Hours / Week",
+      "permutation_importance": 0.00912,
+      "permutation_std": 0.00254,
+      "mean_abs_shap": 0.02902
+    },
+    {
+      "feature": "sex",
+      "label": "Sex",
+      "permutation_importance": 0.00131,
+      "permutation_std": 0.00104,
+      "mean_abs_shap": 0.01708
+    },
+    {
+      "feature": "capital_loss",
+      "label": "Capital Loss",
+      "permutation_importance": 0.00827,
+      "permutation_std": 0.00122,
+      "mean_abs_shap": 0.01044
+    },
+    {
+      "feature": "workclass",
+      "label": "Workclass",
+      "permutation_importance": 0.00166,
+      "permutation_std": 0.00074,
+      "mean_abs_shap": 0.00561
+    },
+    {
+      "feature": "race",
+      "label": "Race",
+      "permutation_importance": 0.00051,
+      "permutation_std": 0.00017,
+      "mean_abs_shap": 0.00226
+    },
+    {
+      "feature": "native_country",
+      "label": "Native Country",
+      "permutation_importance": 6e-05,
+      "permutation_std": 0.00033,
+      "mean_abs_shap": 0.00198
+    }
+  ],
+  "note": "Permutation importance measures ROC-AUC drop on held-out test records when a feature is shuffled; Mean |SHAP| measures average absolute feature attribution across test predictions."
+}

@@ -3,6 +3,9 @@ import { RGBELoader } from "three-stdlib";
 import { gsap } from "gsap";
 
 const setLighting = (scene: THREE.Scene) => {
+  let disposed = false;
+  let envTexture: THREE.DataTexture | null = null;
+
   const directionalLight = new THREE.DirectionalLight(0xc7a9ff, 0);
   directionalLight.intensity = 0;
   directionalLight.position.set(-0.47, -0.32, -1);
@@ -21,41 +24,72 @@ const setLighting = (scene: THREE.Scene) => {
   new RGBELoader()
     .setPath("/models/")
     .load("char_enviorment.hdr", function (texture) {
+      if (disposed) {
+        texture.dispose();
+        return;
+      }
       texture.mapping = THREE.EquirectangularReflectionMapping;
+      envTexture = texture;
       scene.environment = texture;
       scene.environmentIntensity = 0;
       scene.environmentRotation.set(5.76, 85.85, 1);
     });
 
-  function setPointLight(screenLight: any) {
-    if (screenLight.material.opacity > 0.9) {
-      pointLight.intensity = screenLight.material.emissiveIntensity * 20;
+  function setPointLight(screenLight: THREE.Object3D | null) {
+    if (!screenLight) return;
+    const mat = (screenLight as THREE.Mesh).material as THREE.MeshStandardMaterial;
+    if (mat && mat.opacity > 0.9) {
+      pointLight.intensity = mat.emissiveIntensity * 20;
     } else {
       pointLight.intensity = 0;
     }
   }
+
   const duration = 2;
   const ease = "power2.inOut";
-  function turnOnLights() {
-    gsap.to(scene, {
-      environmentIntensity: 0.64,
-      duration: duration,
-      ease: ease,
-    });
-    gsap.to(directionalLight, {
-      intensity: 1,
-      duration: duration,
-      ease: ease,
-    });
-    gsap.to(".character-rim", {
-      y: "55%",
-      opacity: 1,
-      delay: 0.2,
-      duration: 2,
-    });
+  let tweens: gsap.core.Tween[] = [];
+
+  function turnOnLights(rimElement?: HTMLElement | null) {
+    tweens.push(
+      gsap.to(scene, {
+        environmentIntensity: 0.64,
+        duration,
+        ease,
+      }),
+      gsap.to(directionalLight, {
+        intensity: 1,
+        duration,
+        ease,
+      })
+    );
+    if (rimElement) {
+      tweens.push(
+        gsap.to(rimElement, {
+          y: "55%",
+          opacity: 1,
+          delay: 0.2,
+          duration: 2,
+        })
+      );
+    }
   }
 
-  return { setPointLight, turnOnLights };
+  function dispose() {
+    disposed = true;
+    tweens.forEach((t) => t.kill());
+    tweens = [];
+    directionalLight.shadow.map?.dispose();
+    directionalLight.dispose();
+    pointLight.shadow.map?.dispose();
+    pointLight.dispose();
+    if (envTexture) {
+      envTexture.dispose();
+      envTexture = null;
+    }
+    scene.environment = null;
+  }
+
+  return { setPointLight, turnOnLights, dispose };
 };
 
 export default setLighting;
